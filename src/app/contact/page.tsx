@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Section } from "@/components/ui/Section";
 import { Mail, MapPin, Phone, Send, CheckCircle2 } from "lucide-react";
+import { ContactForm } from "@/components/ContactForm";
 
 export const metadata: Metadata = {
   title: "Contact Us | Global Tongue Spoken English Kolathur",
@@ -34,9 +35,9 @@ export default function ContactPage() {
               
               <div className="space-y-6">
                 {[
-                  { icon: MapPin, title: "Our Location", details: "123, Learning Street, Kolathur, Chennai, Tamil Nadu - 600099" },
-                  { icon: Phone, title: "Phone Number", details: "+91 98765 43210\n+91 91234 56789", isPre: true },
-                  { icon: Mail, title: "Email Address", details: "info@globaltongue.in\nadmissions@globaltongue.in" }
+                  { icon: MapPin, title: "Our Location", details: "M N nagar 1st, Lakshmi Amman Koil St, floor, Kolathur, Chennai, Tamil Nadu - 600099" },
+                  { icon: Phone, title: "Phone Number", details: "+91 70106 36360", isPre: true },
+                  { icon: Mail, title: "Email Address", details: "globaltongue.english@gmail.com" }
                 ].map((item, i) => (
                   <div key={i} className="flex items-start gap-4 p-6 rounded-2xl bg-slate-50 border border-slate-100 transition-shadow hover:shadow-md">
                     <div className="bg-primary/10 p-4 rounded-xl shrink-0">
@@ -67,80 +68,14 @@ export default function ContactPage() {
           </div>
 
           {/* Contact Form */}
-          <div className="bg-white p-8 md:p-10 rounded-3xl border shadow-xl shadow-slate-200/50">
-            <h2 className="text-2xl font-bold text-slate-900 mb-6">Send us a Message</h2>
-            <form className="space-y-6">
-              <div className="grid sm:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <label htmlFor="firstName" className="text-sm font-medium text-slate-700">First Name</label>
-                  <input
-                    type="text"
-                    id="firstName"
-                    className="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/20"
-                    placeholder="John"
-                  />
-                </div>
-                <div className="space-y-2">
-                  <label htmlFor="lastName" className="text-sm font-medium text-slate-700">Last Name</label>
-                  <input
-                    type="text"
-                    id="lastName"
-                    className="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/20"
-                    placeholder="Doe"
-                  />
-                </div>
-              </div>
-              
-              <div className="space-y-2">
-                <label htmlFor="email" className="text-sm font-medium text-slate-700">Email Address</label>
-                <input
-                  type="email"
-                  id="email"
-                  className="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/20"
-                  placeholder="john@example.com"
-                />
-              </div>
-              
-              <div className="space-y-2">
-                <label htmlFor="course" className="text-sm font-medium text-slate-700">Interested Course</label>
-                <select
-                  id="course"
-                  className="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/20 bg-white"
-                >
-                  <option value="">Select a Course</option>
-                  <option value="spoken">Spoken English</option>
-                  <option value="grammar">Grammar Masterclass</option>
-                  <option value="ielts">IELTS Training</option>
-                  <option value="other">Other Inquiry</option>
-                </select>
-              </div>
-
-              <div className="space-y-2">
-                <label htmlFor="message" className="text-sm font-medium text-slate-700">Message</label>
-                <textarea
-                  id="message"
-                  rows={4}
-                  className="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/20 resize-none"
-                  placeholder="How can we help you?"
-                ></textarea>
-              </div>
-
-              <button
-                type="button" // Change to submit in actual prod with handler
-                className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-8 py-4 text-base font-bold text-white transition-all hover:bg-primary/90 hover:scale-[1.02] shadow-lg shadow-primary/20"
-              >
-                Send Message
-                <Send className="h-5 w-5" />
-              </button>
-            </form>
-          </div>
+          <ContactForm />
         </div>
       </Section>
 
       {/* Map Section */}
       <section className="h-[400px] md:h-[500px] w-full bg-slate-200">
         <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.082531627964!2d80.20786521528657!3d13.125725790754877!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5264eb7c9bca43%3A0xc6bf8476d0ce782e!2sKolathur%2C%20Chennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1689100000000!5m2!1sen!2sin"
+          src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3885.5886560271892!2d80.2161310751255!3d13.125224987204447!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1s1%5C1%20M%20N%20nagar%201st%2C%20Lakshmi%20Amman%20Koil%20St%2C%20floor%2C%20Kolathur%2C%20Chennai%2C%20Tamil%20Nadu%20600099!5e0!3m2!1sen!2sin!4v1774761487570!5m2!1sen!2sin"
           width="100%"
           height="100%"
           style={{ border: 0 }}

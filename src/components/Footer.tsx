@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BookOpen, MapPin, Phone, Mail, Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
+import {  MapPin, Phone, Mail, Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
 
 export function Footer() {
   return (
@@ -79,15 +79,15 @@ export function Footer() {
             <ul className="flex flex-col gap-4">
               <li className="flex items-start gap-3 text-sm text-slate-300">
                 <MapPin className="h-5 w-5 text-primary shrink-0" />
-                <span>123, Learning Street, Kolathur,<br/>Chennai - 600099.</span>
+                <span>1st, Lakshmi Amman Koil St, floor, Kolathur,<br/>Chennai - 600099.</span>
               </li>
               <li className="flex items-center gap-3 text-sm text-slate-300">
                 <Phone className="h-5 w-5 text-primary shrink-0" />
-                <span>+91 98765 43210</span>
+                <span>+91 70106 36360</span>
               </li>
               <li className="flex items-center gap-3 text-sm text-slate-300">
                 <Mail className="h-5 w-5 text-primary shrink-0" />
-                <span>info@globaltongue.in</span>
+                <span>globaltongue.english@gmail.com</span>
               </li>
             </ul>
           </div>

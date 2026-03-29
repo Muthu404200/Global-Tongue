@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, BookOpen, Clock, CheckCircle, GraduationCap, MapPin, Star, Quote } from "lucide-react";
 import { Section } from "@/components/ui/Section";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
@@ -82,7 +83,7 @@ export default function Home() {
               {/* Using a solid color placeholder for now. Replace with actual image later */}
               <div className="absolute inset-0 flex items-center justify-center bg-slate-200">
                 {/* <BookOpen className="h-32 w-32 text-slate-400" /> */}
-                <img src="/assets/image2.png" className="" alt="logo" />
+                <Image src="/assets/image2.png" alt="Students studying at Global Tongue" fill className="object-cover" sizes="(max-width: 768px) 100vw, 50vw" priority />
               </div>
               
               <div className="absolute -bottom-6 -right-6 md:bottom-10 md:right-10 bg-white p-6 rounded-2xl shadow-xl z-20 hidden sm:block">
@@ -278,7 +279,7 @@ export default function Home() {
                     <div className="absolute inset-0 bg-gradient-to-tr from-secondary/80 to-transparent mix-blend-multiply"></div>
                     <div className="absolute inset-0 flex items-center justify-center">
                         {/* <span className="text-white/20 font-bold text-6xl rotate-12 select-none">Global Tongue</span> */}
-                        <img src="/assets/image1.png" className="" alt="logo" />
+                        <Image src="/assets/image1.png" alt="Why choose Global Tongue" fill className="object-cover" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" />
                     </div>
                 </motion.div>
                 
