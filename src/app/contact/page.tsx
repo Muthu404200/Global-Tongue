@@ -30,7 +30,7 @@ export default function ContactPage() {
             <div>
               <h2 className="text-3xl font-bold text-slate-900 mb-4">Contact Information</h2>
               <p className="text-slate-600 mb-8 text-lg">
-                Reach out to us via phone, email, or visit our institute directly. We are open from Monday to Saturday, 9:00 AM to 8:00 PM.
+                Reach out to us via phone, email, or visit our institute directly. We are open from Monday to Friday, 9:00 AM to 9:00 PM.
               </p>
               
               <div className="space-y-6">

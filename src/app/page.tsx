@@ -37,14 +37,17 @@ export default function Home() {
             </motion.h1>
             
             <motion.p 
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="text-lg md:text-xl text-slate-600 mb-10 max-w-2xl text-balance"
-            >
-              Learn English confidently with Global Tongue. We help students and professionals master communication skills through expert training.
-            </motion.p>
-            
+  initial={{ opacity: 0, y: 20 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.6, delay: 0.2 }}
+  className="text-lg md:text-xl text-slate-600 mb-10 max-w-2xl text-balance"
+>
+  Learn English confidently with Global Tongue. We help students and professionals master communication skills through expert training with a special focus on{" "}
+<span className="text-[#21a8bd] font-semibold tracking-wide inline-block [text-shadow:0_0_6px_rgba(33,168,189,0.6),0_0_12px_rgba(33,168,189,0.4)]">
+  Individual Coaching
+</span> .
+</motion.p>
+             
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}

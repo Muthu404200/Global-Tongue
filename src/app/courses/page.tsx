@@ -15,7 +15,7 @@ export default function CoursesPage() {
       id: "spoken-english",
       title: "Spoken English",
       icon: BookOpen,
-      duration: "2 Months",
+      duration: "6 Months",
       type: "Beginner & Intermediate",
       description: "Designed for individuals who want to overcome hesitation and speak fluent English. We focus on daily life conversations, pronunciation, and building vocabulary.",
       curriculum: [
@@ -30,7 +30,7 @@ export default function CoursesPage() {
       id: "grammar",
       title: "Grammar Masterclass",
       icon: CheckCircle,
-      duration: "1 Month",
+      duration: "6 Month",
       type: "All Levels",
       description: "A deep dive into the rules of the English language. Perfect for students preparing for exams or professionals wanting to write error-free emails and reports.",
       curriculum: [
